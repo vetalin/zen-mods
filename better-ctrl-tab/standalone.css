@@ -1,0 +1,26 @@
+/* Standalone defaults for userChrome.css. See chrome.css for attribution. */
+@import url("chrome.css");
+:root {
+  --psu-better_ctrltab-roundness: 40px;
+  --psu-better_ctrltab-padding: 25px;
+  --psu-better_ctrltab-background: light-dark(rgba(146, 145, 144, 0.94), rgba(24, 23, 22, 0.94));
+  --psu-better_ctrltab-shadow_size: 15px;
+  --psu-better_ctrltab-panel_border_color: transparent;
+  --psu-better_ctrltab-panel_border_width: 0px;
+  --psu-better_ctrltab-panel_maxwidth: 2000px;
+  --psu-better_ctrltab-vertical_position: -50px;
+  --psu-better_ctrltab-preview_focus_background: light-dark(rgba(77, 76, 78, 0.8), rgba(184, 185, 183, 0.3));
+  --psu-better_ctrltab-preview_padding: 20px;
+  --psu-better_ctrltab-preview_border_color: light-dark(rgba(253, 255, 254, 0.1), rgba(83, 82, 79, 0.2));
+  --psu-better_ctrltab-preview_border_width: 1px;
+  --psu-better_ctrltab-preview_text_color: inherit;
+  --psu-better_ctrltab-preview_font_size: 13px;
+  --psu-better_ctrltab-preview_font_family: inherit;
+  --psu-better_ctrltab-preview_font_weight: inherit;
+  --psu-better_ctrltab-preview_label_overflow: 0.5;
+  --psu-better_ctrltab-preview_letter_spacing: 0px;
+  --psu-better_ctrltab-preview_favicon_size: 36px;
+  --psu-better_ctrltab-preview_favicon_outdent: 12px;
+  --psu-better_ctrltab-preview_favicon_background: transparent;
+  --psu-better_ctrltab-preview_favicon_padding: 2px;
+}
